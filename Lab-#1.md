@@ -1,3 +1,4 @@
+### Answers to questions lab 1
 1. A hexadecimal notation is basically a number represented by the base 16 number system. The characters start at 0 and go up to 9 then 10 starts at A through F.
 2. A binary notation is a number represented by the base 2 number system. The system only uses the digits 1 and 0 and as you go up each digit place it raises by another power of 2.
 3. ASCII is a form of code that basically represents normal characters humans can decipher as numeric codes.
