@@ -1,3 +1,7 @@
 Tech Journal Entry 9/4/20 (SCREENSHOTS ON CODE TAB ON REPOSITORY NAMED PING 9-04 or something like that)
 
 In this lab we first started off by establishing a vpn connection or just using a temporary vpn connection. Personally I'm off campus so it should have worked but I couldn't get the windows vpn to work in part 1 so I had to just do part 2 with the temporary machine instead, which is fine by me. Once we established that connection to the cyber.local vpn we could then connect to our assigned skiff workstation and then confirm to see that the skiff station had a connection by using the ipconfig command. Overall this was a good lab to setup the virtual machine and I don't think I could live without the almighty ping command
+
+
+Tech Journal Entry (9/20/20) Lab #2 Processors
+In this lab we researched different types of processors and some of the different features that come in processors. We researched both some mobile processors and also computer CPUs. The main CPU companies for computers are intel and AMD so we got to compare some products from those companies as well. On top of that I also learned that the difference between i3, i5 and i7 with intel processors is that its basically a class label to separate what processors can do what when a new generation of Intel processors come out.
