@@ -21,6 +21,7 @@ C. When comparing these processors I found that the Exynos 9820 had more of an a
 
 
 **Question 3: **
+
 Many people automatically think when they see i3, i5 or i7 that the number represents the # of cores, but that's not actually the case at all. Intel every so often comes out with a new generation, for example 10th generation Intel CPUs started showing up around April-June of this year while 9th generation CPU s first started showing up in October of 2018. Every single generation of Intel CPUs are split into 3 groups based on the potential of what that certain processor could do. The lowest tier of processors would be the i3, these processors could be labeled as a general processor for someone who only uses their PC for more simple tasks. Next on the list would be i5 processors, for this processor type it represents that it could handle most tasks, its like the neutral zone between an i3 and i7. Lastly the i7 processors are used for any task that is very demanding and usually has the most powerful processors out of the three groups.
 
 Sources used: 
