@@ -29,6 +29,14 @@ https://www.pcworld.idg.com.au/article/386100/what_difference_between_an_intel_c
 https://www.theverge.com/2018/8/12/17680384/intels-9th-generation-processors-october-release-date-rumors
 https://www.pcgamesn.com/intel/comet-lake-release-date-performance-specs-price#:~:text=Intel%20Comet%20Lake%20CPUs%20are,April%20%E2%80%93%2026%20June%2C%202020.
 
+**Question 4**
+
+One example of an Intel Processor is the Intel Core i7-10700 processor while one AMD processor could be the 2nd gen Ryzen 7 2700 processor. The Intel processor contains a 2.90GHz base speed and a boost speed of 4.8GHz, the AMD processor has a higher base speed of 3.20GHz while it can only boost to 4.1GHz. Both of the CPUs have 16 threads. The intel processor has a total of 16mb of memory in the cache while the AMD processor is split into 3, the L1 cache has 768KB, L2 has 4MB and L3 has 16mb of memory.
+
+Sources:
+https://www.amd.com/en/products/cpu/amd-ryzen-7-2700
+https://www.intel.com/content/www/us/en/products/processors/core/i7-processors/i7-10700.html
+
 
 
 
