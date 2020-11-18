@@ -32,7 +32,19 @@ Helpful Options: Different Keyboard layouts in Windows language settings.
 I downloaded a virtual box and set up a Linux Ubuntu virtual machine.
 
 **Lab #8a (Exploring Network Tools)**
+We learned how to use the nslookup and traceroute commands 
 
+nslookup: >‘nslookup google.com’
+ping: >ping 'x.x.x.x’
+traceroute: >‘tracert x.x.x.x’ 
+
+
+**Lab #8b (TCPView and Whois)**
+In this lab, we used two more Sysinternals tools: TCPView and Whois.
+
+TCPView- Download from Sysinternals and run it with administrative rights. This tool allows you tool to look at TCP and/or UDP connections as well as processes with IDs on your end.
+
+Whois- Download from Sysinternals, open and cmd and type the command "whois google.com". This is an internet program that uses DNS to find domain name information.
 
 
 
