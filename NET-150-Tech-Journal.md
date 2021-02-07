@@ -17,8 +17,8 @@ You connect devices by again dragging the right wire from the bottom menu and co
 
 You can access the cmd of a desktop on a workstation by clicking on it then clicking on the desktop tab. Then there is a cmd option under that desktop tab. 
 
-Lab 2-2 Observing LAN Activity (3 Points)
-Ususally whatever interface that has the most traffic is the one you want to capture data on
+**Lab 2-2 Observing LAN Activity**
+Usually, whatever interface that has the most traffic is the one you want to capture data on
 
 The ICMP filter can be used to find the traffic for a ping command
 
