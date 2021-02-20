@@ -23,3 +23,14 @@ Usually, whatever interface that has the most traffic is the one you want to cap
 The ICMP filter can be used to find the traffic for a ping command
 
 you find the mac address by clicking on the packet, then there will be a MAC address, if its a ping command there will be a source and a destination MAC
+
+**Lab 3-1 ARP Observation**
+In this lab, Wireshark was used to analyze an ARP broadcast
+
+Admin CMD can be opened by searching cmd in the search bar and right-clicking and selecting the "run as administrator option"
+
+netsh interface ip delete arpcache - command to clear ARP cache
+
+To view just the ARP packets in your capture, you can enter 'arp' in the filter bar at the top of the Wireshark window and hit Enter
+
+**Lab 3-2 Observing ARP In Packet Tracer**
