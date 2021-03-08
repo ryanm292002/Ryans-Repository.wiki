@@ -50,6 +50,33 @@ To enter simulation mode there is a big button on the bottom left, just click it
 
 You can click the edit filters button to show which types of packets are displayed
 
+**Lab 5-1 IP/Subnet Mask Exercises** Exploring IPs and how to change them from decimal to binary
+
+ For translating octets from an IP address into binary we use eight bits regardless of the size of the number. For example, the number 45 will be represented as 00101101 (32 + 8 + 4 + 1), even though the first two bits are zero. The first bit being the highest decimal which is 128 which divides by 2 in each bit till it gets to 1.
+
+To find the network and host ID of an IP address you need its subnet mask. 
+IP Address: 153.104.27.5
+Subnet Mask: 255.255.255.0
+Everywhere there are ones if you convert the subnet mask to binary then that is the network id, 0's in the binary form of the subnet mask would be the host id.
+
+To create a subnet within a network you can borrow bits from the host bits and just convert it to a subnet bit instead.
+
+**Lab 5-2 Subnetting Charts** Given a IP address and had to create 6 separate subnets within that network address
+
+To start creating a subnet you need to figure out how many host bits you need to borrow to create however many subnets you need to make. You do this by doubling the number of subnets you have for every host bit you borrow, so 2 host bits provide 4 subnets, 1 bit provides 2 subnets, 3 provides 6 subnets, and so on and so forth. After you figure that out, figure out your new subnet mask and all that then you can start subnetting with the vlsm table.
+
+To get your broadcast address from your network address, first, you need to find the usable range of IP addresses from that vlsm table. The broadcast is one IP above the last usable IP for each range.
+
+**Lab 6-1 Simple Subnet Design** Create a specified number of equally sized subnetworks on a /24 (Class C) IPv4 Network.
+To know how many bits you need just double the number of bits you borrowed and that's how many subnets it can produce.
+
+**Lab 6-2 Subnetting in Packet Tracer**
+Provided a subnet design, configure proper IP addresses and subnet masks on the router on packet tracer
+Assign proper IP addresses, subnet masks, and default gateways to clients in the subnets on packet tracer
+
+
+
+
 
 
 
