@@ -81,14 +81,14 @@ Part 2: Trace a Route Using Windows Tracert (command line)
 
 Part 3: Compare Traceroute Results
 
-**Lab 9-1 Packet Tracer: Static Routing **
+**Lab 9-1 Packet Tracer: Static Routing**
 Observe and reflect the implications of internetworking when connecting multiple routers
 
 To enter config first type enable to get the #, then type in config terminal to enter config mode 
 to enter a static route, in config mode enter ip route the network your trying to route to then its subnet mask then enter the next hop of the router your configuring
 
 
-**Lab 9-2 Packet Tracer Static Routing, Part II **
+**Lab 9-2 Packet Tracer Static Routing, Part II**
 Configure two routers and multiple subnets using static routes.
 
 The packet will tell the router where to go, if the router has all its routes configured correctly then the packet will move on to the next device.
