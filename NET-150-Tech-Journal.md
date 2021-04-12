@@ -94,6 +94,41 @@ Configure two routers and multiple subnets using static routes.
 The packet will tell the router where to go, if the router has all its routes configured correctly then the packet will move on to the next device.
 
 
+**Lab 10-1 Packet Tracer RIP ** This lab was about learning the configuration of switches and routers and how to enable RIP routing 
+
+Answers to the following questions:
+How do you enable RIPv2 on a router? While in config mode of a routers terminal type "router rip", then specify the version by typing "version 2", and finally route the networks by typing "network (ip of network you wanna route)"
+What networks should a RIP-enabled router advertise? The directly connected networks
+What command do you use to advertise a network? the network then the ip of the network you wanna advertise
+How do you view the PDU details of a packet in Simulation Mode? Find the packet you wanna inspect, hit info then the pdu tab which has the details.
+
+**Lab 10-2 RIP Routing Packet Tracer 2 ** Configuring a network with RIP version 2 in packet tracer
+
+How do you view the routes in a router's routing table?
+From config mode type "show ip route"
+
+**Lab 11-1 VLANs in Packet Tracer Part 1**
+Creating a VLAN network and using trunk and access ports
+
+How do you create a VLAN on a switch?
+From the vlan data base (which is also the command used in the CLI) you add the vlan number and name, then on the interface, you add that VLAN you created
+How do you configure an access port on a switch?
+Access ports are added to the fast ethernet interface, you add the right VLAN to the right interface
+How do you configure a trunk port on a switch?
+You configure it on the gigabit ethernet interface by making sure it's on the trunk port mode then add all the VLANs you created.
+
+**Lab 11-2 VLANs in Packet Tracer Part II** Configuring a router with a switch on a vlan to enable all the devices on the different VLANs to connect to each other
+
+What is required for devices on different VLANs to ping each other?
+They need to be connected to a router by turnk mode that allows the different VLANs to ping/connect to each other
+
+
+
+
+
+
+
+
 
 
 
