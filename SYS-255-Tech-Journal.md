@@ -1,0 +1,25 @@
+# Lab 1
+This lab was a introduction into building our own small network, we setup the environments for both a firewall and a workstation. We created both a WAN and LAN configuration on the firewall so that they could communicate with one another in our lab environment.
+
+- To edit the settings of whatever device you are working on in the vSphere space, you right click the device in the column on the left hand side, in the middle of the popup bar will be a "edit settings" option, both for firewall and the workstation.
+
+-Setting up the WAN and LAN in the firewall was done first by setting the interface and addresses, so you can tell one from another and so they actually connect, without a proper address configuration with the right DCHP and HTTP settings then the connection probably wouldn't work on the workstation
+
+-HOW TO ADD NEW USER WINDOWS 10
+go into lusrmgr.msc and go into the right tab right click and hit new user
+
+-To configure firewall on workstation to allow connection, go to the address of the LAN in a browser, this brings you to the pfSense configuration screen, things like domain, hostname and the primary DNS server (8.8.8.8) were changed to allow for connection to the LAN from the workstation
+
+
+
+-TRACERT
+To specify number of hops in tracert command, tracert -h #ofhops champlain.edu
+
+-PING
+Specify # of pings 
+ping -n #ofpings champlain.edu
+
+**3 topics to study (lab 1)**
+-More about the difference between WAN and LANs, what configurations to use and how to properly setup so they can work together
+-RFC1918 Network- I think its just the type of cable but I still wanna know what makes the difference between RFC cables
+-Powershell- Don't really get the use of PowerShell when there's command line, I'm guessing its just more advanced and can do more than the CMD line
