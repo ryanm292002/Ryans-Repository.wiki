@@ -5,12 +5,14 @@ This lab was a introduction into building our own small network, we setup the en
 
 -**Setting up the WAN and LAN**in the firewall was done first by setting the interface and addresses, so you can tell one from another and so they actually connect, without a proper address configuration with the right DCHP and HTTP settings then the connection probably wouldn't work on the workstation
 
+
 **-HOW TO ADD NEW USER WINDOWS 10**
 go into lusrmgr.msc and go into the right tab right click and hit new user
 
 -**To configure firewall** on workstation to allow connection, go to the address of the LAN in a browser, this brings you to the pfSense configuration screen, things like domain, hostname and the primary DNS server (8.8.8.8) were changed to allow for connection to the LAN from the workstation
 
-
+**whoami vs hostname command**
+whoami gives specific user currently using the host while hostname gives just the name you gave your desktop 
 
 -**TRACERT**
 To specify number of hops in tracert command, tracert -h #ofhops champlain.edu
