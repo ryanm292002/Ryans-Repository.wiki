@@ -3,7 +3,7 @@ This lab was a introduction into building our own small network, we setup the en
 
 - **To edit the settings of whatever device you are working on in the vSphere space**, you right click the device in the column on the left hand side, in the middle of the popup bar will be a "edit settings" option, both for firewall and the workstation.
 
--**Setting up the WAN and LAN **in the firewall was done first by setting the interface and addresses, so you can tell one from another and so they actually connect, without a proper address configuration with the right DCHP and HTTP settings then the connection probably wouldn't work on the workstation
+-**Setting up the WAN and LAN**in the firewall was done first by setting the interface and addresses, so you can tell one from another and so they actually connect, without a proper address configuration with the right DCHP and HTTP settings then the connection probably wouldn't work on the workstation
 
 **-HOW TO ADD NEW USER WINDOWS 10**
 go into lusrmgr.msc and go into the right tab right click and hit new user
