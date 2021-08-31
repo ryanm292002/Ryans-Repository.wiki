@@ -23,5 +23,19 @@ ping -n #ofpings champlain.edu
 
 **3 topics to study (lab 1)**
 -More about the difference between WAN and LANs, what configurations to use and how to properly setup so they can work together
+LANS tend to be smaller which results in faster speeds and lower prices but limits the distnace the lan can span over
+WAN- Over larger locations, as a result and opposite of the LAN its slower and more costly
+
+(https://www.tribuscomputer.com/lan-vs-wan-the-pros-cons-of-each/)
+
+
 -RFC1918 Network- I think its just the type of cable but I still wanna know what makes the difference between RFC cables
+
+Turns out I was wrong, an RFC1918 network is basically just a term to describe private networks
+(https://www.ucl.ac.uk/isd/services/get-connected/wired-networks/use-private-rfc1918-address-space-ucl-internal-network)
+
+
 -Powershell- Don't really get the use of PowerShell when there's command line, I'm guessing its just more advanced and can do more than the CMD line
+
+PowerShell can be used for more advanced things rather than just simple commands, things like automation scripts or "cmdlets" 
+(https://www.temok.com/blog/powershell-vs-cmd-command-prompt/)
