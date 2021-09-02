@@ -44,7 +44,7 @@ PowerShell can be used for more advanced things rather than just simple commands
 # Lab 2
 This lab was about setting up a DNS within our virtual lab environment and adding two new users to it for use on the workstation
 
-- **Active Directory Domain installation** takes place within the Windows Server Manager, we were already given a workstation for active directory with Windows server 2016 installed 
+-**Active Directory Domain installation** takes place within the Windows Server Manager, we were already given a workstation for active directory with Windows server 2016 installed 
 
 -**DSRM Passwords** setup just incase the active directory ever has some error 
 
