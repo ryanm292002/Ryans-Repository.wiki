@@ -48,11 +48,14 @@ This lab was about setting up a DNS within our virtual lab environment
 
 -*DSRM Passwords* setup just incase the active directory ever has some
 
+-*Local Server Tab* (within Windows Server) Good for basic configuration of your server and just to easily check if everything looks right
+
 
 
 
 
 *3 Topics to Study*
+
 
 - Forest - Something related to domains, the other options are relating to adding single domains to already existing forests, so im guessing forests are just the term for either a wide area or local group of domains
 
