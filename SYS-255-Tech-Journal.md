@@ -39,3 +39,21 @@ Turns out I was wrong, an RFC1918 network is basically just a term to describe p
 
 PowerShell can be used for more advanced things rather than just simple commands, things like automation scripts or "cmdlets" 
 (https://www.temok.com/blog/powershell-vs-cmd-command-prompt/)
+
+
+# Lab 2
+This lab was about setting up a DNS within our virtual lab environment 
+
+- *Active Directory Domain installation* takes place within the Windows Server Manager, we were already given a workstation for active directory with Windows server 2016 installed 
+
+-*DSRM Passwords* setup just incase the active directory ever has some
+
+
+
+
+
+*3 Topics to Study*
+
+- Forest - Something related to domains, the other options are relating to adding single domains to already existing forests, so im guessing forests are just the term for either a wide area or local group of domains
+
+
