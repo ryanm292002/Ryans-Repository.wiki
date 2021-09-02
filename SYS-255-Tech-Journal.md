@@ -42,13 +42,25 @@ PowerShell can be used for more advanced things rather than just simple commands
 
 
 # Lab 2
-This lab was about setting up a DNS within our virtual lab environment 
+This lab was about setting up a DNS within our virtual lab environment and adding two new users to it for use on the workstation
 
 - *Active Directory Domain installation* takes place within the Windows Server Manager, we were already given a workstation for active directory with Windows server 2016 installed 
 
 -*DSRM Passwords* setup just incase the active directory ever has some error 
 
 -*Local Server Tab* (within Windows Server) Good for basic configuration of your server and just to easily check if everything looks right
+
+-*Creating the active directory/adding ADDS within Windows Server*:
+ 1.Windows Server, manage tab, add roles and features
+ 2. (configuration might be different for different situations) Select Active Directory Domain Services->Add Features.  Pick Active Directory Domain Services
+
+-*Creating a forest within windows server (creating the domain)*: After ADDS is deployed you wanna actually make a domain for all your different workstations to join
+1. Click Flag Icon, "promote this server to domain controller" 
+2. In deployment configuration tab, select "add a new forest option", name your domain what you please, in this case its ryan.local, add dsrm password (recovery)
+
+-*DNS Manager* can be found within windows server: Server Manager/DNS/AD01 context menu (right click whatever directory you are trying to configure) 
+
+-*To add new pts records in your DNS*
 
 
 
