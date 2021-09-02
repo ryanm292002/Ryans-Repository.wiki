@@ -46,7 +46,7 @@ This lab was about setting up a DNS within our virtual lab environment
 
 - *Active Directory Domain installation* takes place within the Windows Server Manager, we were already given a workstation for active directory with Windows server 2016 installed 
 
--*DSRM Passwords* setup just incase the active directory ever has some
+-*DSRM Passwords* setup just incase the active directory ever has some error 
 
 -*Local Server Tab* (within Windows Server) Good for basic configuration of your server and just to easily check if everything looks right
 
