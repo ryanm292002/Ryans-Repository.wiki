@@ -66,9 +66,11 @@ This lab was about setting up a DNS within our virtual lab environment and addin
 
 
 
-*3 Topics to Study*
+*Topics to Study*
 
 
 - Forest - Something related to domains, the other options are relating to adding single domains to already existing forests, so im guessing forests are just the term for either a wide area or local group of domains
+
+-Active Directory vs Domain Controller- Active Directory is where you find the configuration of all the users and groups within your network, the domain controller is basically the server that runs the active directory
 
 
