@@ -75,8 +75,49 @@ This lab was about setting up a DNS within our virtual lab environment and addin
 
 
 # Lab 3
+This lab was mostly about working in a Linux (censeos) command line environment and setting up the Linux environment to setup the DHCP server for the LAN  were currently setting up
+
+useradd -mk /etc/skel -s /bin/bash -d /home/username username
+
+**SSH**
+ssh rmorrissey@dhcp01-ryan
+
+**-HELPFUL LINUX COMMANDS**
+Man - documentation of all different commands within linux, different options such as man df which gives all the options for commands relating to reporting file system disk space usage
+
+Cat .bash_history - Cat displays content of a file, .bash_history is a file you can use to lookback on commands you've run previously in the linux system
+Nmtui - command to bring up an easy gui IP configuration tool within centos
+Cd - change directory
+Cd .. - change to parent directory
+Cd ~ - go to home directory
+Pwd - print working directory,  tells you what directory you are working in
+History | head -n 10 - prints first 10 commands used within linux
+History- prints commands used previously within ssh session
+sudo - allows you to use root privileges for a command, sudo -i allows you to gain access to root privileges until you don't need it anymore
+Mkdir - make a new directory 
+passwd username - change password for newly created user 
+
+Topics to study
+Just practice linux, go through and learn commands and all the options for the command, im sure just using linux is the best way to do this
 
 
 # Lab 4
+This lab was actually configuring our new Linux censos VM to be the DHCP server, also configuring the workstation to automatically be configured on the network by the new DHCP setup.
+
+Download putty or use ssh through powershell to access dhcp server through workstation, makes it less complicated. 
+
+sudo yum install dhcp - installs dhcp package on linux device
+
+vi /etcdhcp/dhcp.conf - make sure to be on root, access dhcp config server file 
+
+*once in config file(using addressses from lab, change when using your address) *
+subnet 10.0.5.0 netmask 255.55.255.0 {
+option routers 10.0.5.2; 
+option subnet-mask 255.255.255.0;
+option domain-name "ryan.local";
+option domain-name-servers 10.0.5.5;
+range 10.0.5.100 10.0.5.150; 
+}
+
 
 
