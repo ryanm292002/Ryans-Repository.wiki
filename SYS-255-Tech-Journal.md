@@ -74,3 +74,9 @@ This lab was about setting up a DNS within our virtual lab environment and addin
 -Active Directory vs Domain Controller- Active Directory is where you find the configuration of all the users and groups within your network, the domain controller is basically the server that runs the active directory
 
 
+# Lab 3
+
+
+# Lab 4
+
+
