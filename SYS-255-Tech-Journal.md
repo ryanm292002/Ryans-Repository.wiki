@@ -85,20 +85,21 @@ ssh rmorrissey@dhcp01-ryan
 **-HELPFUL LINUX COMMANDS**
 Man - documentation of all different commands within linux, different options such as man df which gives all the options for commands relating to reporting file system disk space usage
 
-Cat .bash_history - Cat displays content of a file, .bash_history is a file you can use to lookback on commands you've run previously in the linux system
-Nmtui - command to bring up an easy gui IP configuration tool within centos
-Cd - change directory
-Cd .. - change to parent directory
-Cd ~ - go to home directory
-Pwd - print working directory,  tells you what directory you are working in
-History | head -n 10 - prints first 10 commands used within linux
-History- prints commands used previously within ssh session
-sudo - allows you to use root privileges for a command, sudo -i allows you to gain access to root privileges until you don't need it anymore
-Mkdir - make a new directory 
-passwd username - change password for newly created user 
+-Cat .bash_history - Cat displays content of a file, .bash_history is a file you can use to lookback on commands you've run previously in the linux system
+-Nmtui - command to bring up an easy gui IP configuration tool within centos
+-Cd - change directory
+-Cd .. - change to parent directory
+-Cd ~ - go to home directory
+-Pwd - print working directory,  tells you what directory you are working in
+-History | head -n 10 - prints first 10 commands used within linux
+-History- prints commands used previously within ssh session
+-sudo - allows you to use root privileges for a command, sudo -i allows you to gain access to root privileges until you don't need it anymore
+-Mkdir - make a new directory 
+-passwd username - change password for newly created user 
 
 Topics to study
 Just practice linux, go through and learn commands and all the options for the command, im sure just using linux is the best way to do this
+good, basic site: https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners
 
 
 # Lab 4
