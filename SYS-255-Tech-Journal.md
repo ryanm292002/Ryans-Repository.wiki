@@ -138,5 +138,15 @@ range 10.0.5.100 10.0.5.150;
 - firewall-cmd --list-all
 
 
-**to configure device to be on dhcp rather than manually entering addresses" 
+**to configure device to be on dhcp rather than manually entering addresses** 
 -Go into ipv4 properties of your adapter in use and click the obtain automatically option for the IP and DNS address, it'll work if you're connected and if your dhcp server address is shown in a ipconfig /all
+
+**3 DHCP items to learn about**
+ used : https://www.pearsonitcertification.com/articles/article.aspx?p=2438944
+
+
+Scope - the scope of a dhcp server usually relates to the span of addresses that the dhcp server has at its disposal to give to devices requesting a new address, a dhcp server might have multiple scopes to work with subnets 
+
+address leasing - the process of the dhcp server leasing or letting a device use an address, the dhcp server sets up a list of the scope of all its addresses thats been leased, what device its assigned to, the duration of the assignment, general things like that
+
+Reservation - alternative to static addressing on the dhcp server that sets a certain IP with a devices MAC address, this is for organization purposes, even if you run ifconfig /renew you will get the same IP as before unless you actually go into the reservation and remove the IP from the MAC from there
