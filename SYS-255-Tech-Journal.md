@@ -99,7 +99,12 @@ Man - documentation of all different commands within linux, different options su
 
 Topics to study
 Just practice linux, go through and learn commands and all the options for the command, im sure just using linux is the best way to do this
-good, basic site: https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners
+
+-nano, vi, jed - text editors for linux, nano and vi come prebuilt into the linux interface
+-uname, uname -a - displays information about your linux system, -a just adds more information so you get the full scope of things
+- apt-get - used to install different packages on your linux system, for example above jed the text editor dosnt come with linux so to install it you would use "sudo apt-get install jed" 
+
+site for commands: https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners
 
 
 # Lab 4
