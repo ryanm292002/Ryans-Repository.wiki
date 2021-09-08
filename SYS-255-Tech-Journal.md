@@ -116,7 +116,7 @@ sudo yum install dhcp - installs dhcp package on linux device
 
 vi /etcdhcp/dhcp.conf - make sure to be on root, access dhcp config server file 
 
-*once in config file(using addressses from lab, change when using your address) *
+***once in config file(using addressses from lab, change when using your address)***
 subnet 10.0.5.0 netmask 255.55.255.0 {
 option routers 10.0.5.2; 
 option subnet-mask 255.255.255.0;
@@ -125,5 +125,18 @@ option domain-name-servers 10.0.5.5;
 range 10.0.5.100 10.0.5.150; 
 }
 
+**To start DHCP server once configuration is 100% correct**
+-be root user
+- run command "systemctl start dhcpd"    (systemCTL not ct1)
+- "systemctl status dhcpd" check to see if dhcp is active
+- "systemctl enable dhcpd" make sure to enable dhcpd, so next reboot it works, if dhcpd is not functioning next boot this is probably why
+
+**once dhcp is started, add the ports associated with dhcp permanently**
+- Be in root
+- firewall-cmd  --add-service=dhcp --permanent
+- firewall-cmd --reload 
+- firewall-cmd --list-all
 
 
+**to configure device to be on dhcp rather than manually entering addresses" 
+-Go into ipv4 properties of your adapter in use and click the obtain automatically option for the IP and DNS address, it'll work if you're connected and if your dhcp server address is shown in a ipconfig /all
