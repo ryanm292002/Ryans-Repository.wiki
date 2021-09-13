@@ -155,7 +155,7 @@ Reservation - alternative to static addressing on the dhcp server that sets a ce
 
 This lab was all about setting up our AD to have new OUs and within those OUs setup new policies
 
--** to get to the AD users and computers editing screen**
+** to get to the AD users and computers editing screen**
 1. In windows server go to "tools" then hit the active directory users and computers option
 
 In Lab 2 we installed the AD domain service where we created a forest, thats what were editing now
@@ -167,4 +167,18 @@ in this lab we created an accounts OU for users, a computer OU where host device
 **to add new users or groups**
 Within the correct OU you right click and find the new object you want to add to your OU
 You can add users to groups by right clicking the group and in the properties pop-up go to members and add new users as needed
+When creating groups in a company its good practice to name the group by department name
+
+**creating new group policy**
+In windows server again go to tools but select the "group policy management" option
+when creating policy you right click the OU you want to add the policy to and hit the "create a GPO in this domain, and Link it here..."
+All authenticated users can apply and read GPOs so you have to make sure only the groups you want have access through the security filter ( scope tab when you click on policy) under the delegation tab you want to make sure the policy is applying to what groups youve added to the policies filter
+
+**changing policies** in group policy management you right click the edit policy setting and enable or disable whatever setting you want to apply to the policy
+
+**plan for next week**
+I think for next week the best way to work through something that we've already done is by using what resources we've already made ourselves to simply repeat the process, as long as every part of the labs were correct then I should be fine in rebuilding the network. The lab manuals more specifically because they're pretty much instructions on how to build the network were gonna be destroyed. I might have to use my techjournal aswell to get more info on what to do or maybe a command that I forget. If I need assistance, I'll first contact a peer. If that doesn't work go to google, if that doesn't work go to the teacher for help. They may already be up but maybe having the wooclap sessions to go back and work through again on the canvas could possibly help. 
+
+
+
 
