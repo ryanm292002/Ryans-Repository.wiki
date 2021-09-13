@@ -150,3 +150,21 @@ Scope - the scope of a dhcp server usually relates to the span of addresses that
 address leasing - the process of the dhcp server leasing or letting a device use an address, the dhcp server sets up a list of the scope of all its addresses thats been leased, what device its assigned to, the duration of the assignment, general things like that
 
 Reservation - alternative to static addressing on the dhcp server that sets a certain IP with a devices MAC address, this is for organization purposes, even if you run ifconfig /renew you will get the same IP as before unless you actually go into the reservation and remove the IP from the MAC from there
+
+# Lab 5 ADDS + Group Policy
+
+This lab was all about setting up our AD to have new OUs and within those OUs setup new policies
+
+-** to get to the AD users and computers editing screen**
+1. In windows server go to "tools" then hit the active directory users and computers option
+
+In Lab 2 we installed the AD domain service where we created a forest, thats what were editing now
+
+**to add new OU**
+right click, in this instance the forest, hit new then click the "organizational unit" option 
+in this lab we created an accounts OU for users, a computer OU where host devices go and a groups OU to organize new groups we create
+
+**to add new users or groups**
+Within the correct OU you right click and find the new object you want to add to your OU
+You can add users to groups by right clicking the group and in the properties pop-up go to members and add new users as needed
+
