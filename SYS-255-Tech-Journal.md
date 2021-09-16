@@ -180,5 +180,11 @@ All authenticated users can apply and read GPOs so you have to make sure only th
 I think for next week the best way to work through something that we've already done is by using what resources we've already made ourselves to simply repeat the process, as long as every part of the labs were correct then I should be fine in rebuilding the network. The lab manuals more specifically because they're pretty much instructions on how to build the network were gonna be destroyed. I might have to use my techjournal aswell to get more info on what to do or maybe a command that I forget. If I need assistance, I'll first contact a peer. If that doesn't work go to google, if that doesn't work go to the teacher for help. They may already be up but maybe having the wooclap sessions to go back and work through again on the canvas could possibly help. 
 
 
+# Lab 6 A deeper look at DNS
+This lab was just reinforcing the ideas of DNS, it was mostly just taking a Wireshark packet, running some pings and exploring the various DNS packets we got as a result. 
+
+The important thing to take away from the lab is how the DNS packet is structured and also the various types of DNS records there are and how they differ from one another
+
+
 
 
