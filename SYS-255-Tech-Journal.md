@@ -186,10 +186,24 @@ This lab was just reinforcing the ideas of DNS, it was mostly just taking a Wire
 The important thing to take away from the lab is how the DNS packet is structured and also the various types of DNS records there are and how they differ from one another
 
 # Create Custom GPO lab
-Script and batch file code for creating a "last login" text file when user logs in
+This lab was about creating a custom GPO through using a script and a batch file to launch the script. 
 
+We created a custom GPO policy for users where when they login the script below launches and a text file is created on the users desktop that says when the user last logged in
+
+For RSAT GPO management tool (run with elevated privilege): 
+
+DISM.exe /Online /add-capability /CapabilityName:Rsat.GroupPolicy.Management.Tools~~~~0.0.1.0
+
+*make sure to test scripts through the bat files to make sure it works before making it into a policy*
+
+Location of where to find adding scripts in GPO editor: Navigate under User Configuration =>  Policies => Windows Settings => Scripts (Logon/Logoff)
+
+
+
+Script and batch file code for creating a "last login" text file when user logs in
 -Powershell Script code: https://github.com/ryanm292002/Ryans-Repository/blob/master/lastLogon.ps1 <br/>
 -Batch code: https://github.com/ryanm292002/Ryans-Repository/blob/master/LastLogon.bat
+
 
 
 
