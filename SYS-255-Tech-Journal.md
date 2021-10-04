@@ -194,7 +194,7 @@ For RSAT GPO management tool (run with elevated privilege):
 
 DISM.exe /Online /add-capability /CapabilityName:Rsat.GroupPolicy.Management.Tools~~~~0.0.1.0
 
-*make sure to test scripts through the bat files to make sure it works before making it into a policy*
+*make sure to test scripts through the bath files to make sure it works before making it into a policy*
 
 Location of where to find adding scripts in GPO editor: Navigate under User Configuration =>  Policies => Windows Settings => Scripts (Logon/Logoff)
 
