@@ -190,11 +190,11 @@ This lab was about creating a custom GPO through using a script and a batch file
 
 We created a custom GPO policy for users where when they login the script below launches and a text file is created on the users desktop that says when the user last logged in
 
-For RSAT GPO management tool (run with elevated privilege): 
+**For adding GPO management tool to RSAT machine (run with elevated privilege):**
 
 DISM.exe /Online /add-capability /CapabilityName:Rsat.GroupPolicy.Management.Tools~~~~0.0.1.0
 
-*make sure to test scripts through the bath files to make sure it works before making it into a policy*
+*make sure to test scripts through the batch files to make sure it works before making it into a policy*
 
 Location of where to find adding scripts in GPO editor: Navigate under User Configuration =>  Policies => Windows Settings => Scripts (Logon/Logoff)
 
