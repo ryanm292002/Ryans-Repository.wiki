@@ -221,7 +221,7 @@ ps -ef (#centOS shows all running processes)
 
 lsof (list all open files)  -i -n (dont resolve hostnames)
 
-grep smtp /etc/services ( list of common protocols used for smtp)
+grep smtp /etc/services ( list of commone information such as ports for SMTP, can replace with pop3 or imap if needed)
 
 configure or apach postfix site:wiki.centos.org (advanced google search  filter)
 
