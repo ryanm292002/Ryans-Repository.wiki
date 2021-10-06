@@ -209,10 +209,12 @@ Script and batch file code for creating a "last login" text file when user logs 
 Using centOS we installed a new smtp server through postfix and a pop3/imap server through dovecot
 
 *Creating user* 
+
 useradd -mk /etc/skel -s /bin/bash -d /home/ddunston -G wheel ddunston 
 (replace ddunston with ryan for exmaple)
 
 *Install* 
+
 yum install dovecot (or if installing postfix just replace dovecot) 
 
 
