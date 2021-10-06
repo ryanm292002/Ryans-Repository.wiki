@@ -217,6 +217,16 @@ useradd -mk /etc/skel -s /bin/bash -d /home/ddunston -G wheel ddunston
 
 yum install dovecot (or if installing postfix just replace dovecot) 
 
+ps -ef (#centOS shows all running processes)
+
+lsof (list all open files)  -i -n (dont resolve hostnames)
+
+grep smtp /etc/services ( list of common protocols used for smtp)
+
+configure or apach postfix site:wiki.centos.org (advanced google search  filter)
+
+doveconf -n | head -n 1 (found location of doveconf file)
+
 
 
 
