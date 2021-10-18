@@ -253,6 +253,8 @@ Helpful site used: https://activedirectorypro.com/configure-dhcp-server/
 
 - Go through like creating any other server, make sure to choose the right server, when you get to the server roles make sure you have the dhcp option checked off 
 
+- Once the installation is complete make sure you  hit the complete DHCP configuration option
+
 - Once you have a DHCP server you should be able to right click it and go through the DHCP manager to edit stuff like the scope of your server
 
 -REMINDER: never forget ipconfig /release and ipconfig /renew that fixed a couple of problems on this lab
