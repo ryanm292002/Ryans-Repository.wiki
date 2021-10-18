@@ -227,6 +227,19 @@ configure or apach postfix site:wiki.centos.org (advanced google search  filter)
 
 doveconf -n | head -n 1 (found location of doveconf file)
 
+# Creating Scheduled Task
+To create a scheduled task, say for a script you use the task scheduler gui or you can make a script but the gui is easier.
+
+USE: https://o365reports.com/2019/08/02/schedule-powershell-script-task-scheduler/
+
+-right click the task scheduler main directory and create a new task.
+
+-Set schedule name to whatever and select options 'run only when user is logged on' and 'run with highest privileges' 
+
+-Set timing for whatever is needed but make sure to change duration from 1 day as well
+
+-Adding new action: for this we put the default PowerShell program under the program/script option, add arguments is where the script file went and the start in option was set as the desktop because that's where the script was located
+
 
 
 
