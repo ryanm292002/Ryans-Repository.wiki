@@ -243,8 +243,8 @@ USE: https://o365reports.com/2019/08/02/schedule-powershell-script-task-schedule
 # DHCP is DOWN lab (implementing DNS through Windows instead of linux)
 Helpful site used: https://activedirectorypro.com/configure-dhcp-server/
 
--When DHCP isnt an option, 10.0.5.1 was used as a static IP for wks01 that worked 
-
+- When DHCP isnt an option, 10.0.5.1 was used as a static IP for wks01 that worked 
+ 
 - You can straight up add a new server or do what we did and added a dhcp role to our already running active directory server so now it has DNS and DHCP management capabilities
 
 - Accomplished through server manager so make sure to have that
@@ -257,7 +257,7 @@ Helpful site used: https://activedirectorypro.com/configure-dhcp-server/
 
 - Once you have a DHCP server you should be able to right click it and go through the DHCP manager to edit stuff like the scope of your server
 
--REMINDER: never forget ipconfig /release and ipconfig /renew that fixed a couple of problems on this lab
+- REMINDER: never forget ipconfig /release and ipconfig /renew that fixed a couple of problems on this lab
 
 
 
