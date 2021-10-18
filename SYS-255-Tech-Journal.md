@@ -240,8 +240,22 @@ USE: https://o365reports.com/2019/08/02/schedule-powershell-script-task-schedule
 
 -Adding new action: for this we put the default PowerShell program under the program/script option, add arguments is where the script file went and the start in option was set as the desktop because that's where the script was located
 
+# DHCP is DOWN lab (implementing DNS through Windows instead of linux)
+Helpful site used: https://activedirectorypro.com/configure-dhcp-server/
 
+-When DHCP isnt an option, 10.0.5.1 was used as a static IP for wks01 that worked 
 
+- You can straight up add a new server or do what we did and added a dhcp role to our already running active directory server so now it has DNS and DHCP management capabilities
+
+- Accomplished through server manager so make sure to have that
+
+- Go to maange, "add roles and features" 
+
+- Go through like creating any other server, make sure to choose the right server, when you get to the server roles make sure you have the dhcp option checked off 
+
+- Once you have a DHCP server you should be able to right click it and go through the DHCP manager to edit stuff like the scope of your server
+
+-REMINDER: never forget ipconfig /release and ipconfig /renew that fixed a couple of problems on this lab
 
 
 
