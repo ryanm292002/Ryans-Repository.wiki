@@ -303,6 +303,13 @@ Run sudo systemctl reload httpd
 
 -in search tab you have to do ip and index.php to get to your php page so for this lab it was, 10.0.5.4/index.php
 
+HELPFUL LINKS:
+-https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7
+-https://linuxize.com/post/install-php-7-on-centos-7/
+
+
+
+
 
 
 
