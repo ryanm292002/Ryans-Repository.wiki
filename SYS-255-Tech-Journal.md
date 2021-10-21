@@ -307,6 +307,33 @@ HELPFUL LINKS:
 -https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7
 -https://linuxize.com/post/install-php-7-on-centos-7/
 
+# Adding Linux system to Windows Active Directory Domain
+
+- Make sure to add a 
+
+1. Install realmd
+
+-  yum install realmd oddjob oddjob-mkhomedir sssd adcli openldap-clients policycoreutils-python samba-common ` samba-common-tools krb5-workstation
+
+-realm list (check to ensure you arnt in any domain 
+
+2. Join domain
+
+- realm discover ad.example.com (ryan.local)
+
+- realm join ad.example.com 
+
+- check:  (cat) /etc/krb5.conf, /etc/sssd/sssd.conf
+
+3. Test for domain
+- id user@domain.example.com (use a user in the active directory to test)
+- ssh user@domain.example.com
+
+Should be able to access domain users on linux system 
+
+
+HELPFUL SITE: https://www.thegeekdiary.com/how-to-connect-to-an-active-directory-domain-using-realmd-configure-centos-rhel-7-as-active-directory-client/
+
 
 
 
