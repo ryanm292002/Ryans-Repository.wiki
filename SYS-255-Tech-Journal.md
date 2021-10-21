@@ -299,8 +299,9 @@ Run sudo systemctl reload httpd
 -in the same directory, /var/www/html/
 -Create new file called /var/www/html/index.php, make changes in there
 
-Run sudo systemctl reload httpd
-in search tab you have to do ip and index.php so for this lab it was, 10.0.5.4/index.php
+-Run sudo systemctl reload httpd
+
+-in search tab you have to do ip and index.php to get to your php page so for this lab it was, 10.0.5.4/index.php
 
 
 
