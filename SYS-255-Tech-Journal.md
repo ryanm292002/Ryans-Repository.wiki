@@ -316,7 +316,7 @@ ADD WEB SERVER TO DNS, EVEN IF MAIL AND WEB ARE RUNNING ON SAME SYSTEM AND USE S
 
 -  yum install realmd oddjob oddjob-mkhomedir sssd adcli openldap-clients policycoreutils-python samba-common ` samba-common-tools krb5-workstation
 
--realm list (check to ensure you arnt in any domain 
+-realm list (check to ensure you aren't in any domain )
 
 2. Join domain
 
@@ -324,13 +324,13 @@ ADD WEB SERVER TO DNS, EVEN IF MAIL AND WEB ARE RUNNING ON SAME SYSTEM AND USE S
 
 - realm join ad.example.com 
 
-- check:  (cat) /etc/krb5.conf, /etc/sssd/sssd.conf
+- check:  (cat) /etc/krb5.conf, /etc/sssd/sssd.conf (check for your domain name, should be listed multiple times throughout these files)
 
 3. Test for domain
 - id user@domain.example.com (use a user in the active directory to test)
 - ssh user@domain.example.com
 
-Should be able to access domain users on linux system 
+Should be able to access domain users on Linux system 
 
 
 HELPFUL SITE: https://www.thegeekdiary.com/how-to-connect-to-an-active-directory-domain-using-realmd-configure-centos-rhel-7-as-active-directory-client/
