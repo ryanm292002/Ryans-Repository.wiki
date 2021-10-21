@@ -259,6 +259,52 @@ Helpful site used: https://activedirectorypro.com/configure-dhcp-server/
 
 - REMINDER: never forget ipconfig /release and ipconfig /renew that fixed a couple of problems on this lab
 
+#Installing Apache Webserver and PHP 
+
+root for apache on most linux: /var/www/html
+
+Use IP of the mail/web server when searching your page in browser tab
+
+DO NOT be in root, be in sudo of a user when installing apache
+
+1. sudo yum update httpd
+2. sudo yum install httpd
+3. sudo firewall-cmd --permanent --add-service=http
+4. sudo firewall-cmd --permanent --add-service=https
+5. sudo firewall-cmd --reload
+(apache should now be installed
+6. sudo systemctl start httpd
+7. sudo systemctl status httpd (should see active status, if not somethings been done wrong)
+8. hostname -I (get the IP to put in browser) 
+9. In a browser tab search up http://10.0.5.4 (or whatever your server ip is)
+you should see a test page that indicates the web server is working 
+
+
+
+*editing home page*
+
+- vi /var/www/html/index.html (you wont see any data, have to add it in yourself)
+
+Always run 'sudo systemctl reload httpd' after making changes for them to work, I think restart would also work
+
+*installing php*
+1. sudo yum-config-manager --enable remi-php73
+2. sudo yum install php php-common php-opcache php-mcrypt php-cli php-gd php-curl php-mysqlnd
+(should be installed now)
+3. php -v (prints php version, verifies installation)
+
+Run sudo systemctl reload httpd
+
+*Edit php*
+-in the same directory, /var/www/html/
+-Create new file called /var/www/html/index.php, make changes in there
+
+Run sudo systemctl reload httpd
+in search tab you have to do ip and index.php so for this lab it was, 10.0.5.4/index.php
+
+
+
+
 
 
 
