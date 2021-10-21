@@ -307,9 +307,10 @@ HELPFUL LINKS:
 -https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7
 -https://linuxize.com/post/install-php-7-on-centos-7/
 
+ADD WEB SERVER TO DNS, EVEN IF MAIL AND WEB ARE RUNNING ON SAME SYSTEM AND USE SAME IP
+
 # Adding Linux system to Windows Active Directory Domain
 
-- Make sure to add a 
 
 1. Install realmd
 
