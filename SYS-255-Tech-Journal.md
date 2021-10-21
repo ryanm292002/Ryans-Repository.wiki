@@ -259,7 +259,7 @@ Helpful site used: https://activedirectorypro.com/configure-dhcp-server/
 
 - REMINDER: never forget ipconfig /release and ipconfig /renew that fixed a couple of problems on this lab
 
-#Installing Apache Webserver and PHP 
+# Installing Apache Webserver and PHP 
 
 root for apache on most linux: /var/www/html
 
