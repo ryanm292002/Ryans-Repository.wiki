@@ -335,6 +335,13 @@ Should be able to access domain users on Linux system
 
 HELPFUL SITE: https://www.thegeekdiary.com/how-to-connect-to-an-active-directory-domain-using-realmd-configure-centos-rhel-7-as-active-directory-client/
 
+# APACHE LOGS LAB
+
+| Left-aligned | Field Name | 
+| :---         |    Client IP Address     |   
+| git status   | Request Line    | 
+| git diff     | git diff       | 
+
 
 
 
