@@ -337,10 +337,10 @@ HELPFUL SITE: https://www.thegeekdiary.com/how-to-connect-to-an-active-directory
 
 # APACHE LOGS LAB
 
-| Left-aligned | Field Name | 
-| :---         |    Client IP Address     |   
-| git status   | Request Line    | 
-| git diff     | git diff       | 
+| Left-aligned | Field Name           | 
+| :---         | Client IP Address    |   
+| git status   | Request Line         | 
+| git diff     | git diff             | 
 
 
 
