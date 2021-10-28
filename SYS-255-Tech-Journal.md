@@ -337,13 +337,26 @@ HELPFUL SITE: https://www.thegeekdiary.com/how-to-connect-to-an-active-directory
 
 # APACHE LOGS LAB
 
-| Left-aligned | Field Name           | 
-| :---         | Client IP Address    |   
-| git status   | Request Line         | 
-| git diff     | git diff             | 
+**Unsuccessful site log example**
+
+| Field Value  | Field Name |
+| ------------- | ------------- |
+| 10.0.5.4  | Client IP |
+| 28/OCT/2021:10:41:59  | Timestamp  |
+| Get /doesnotexist.html HTTP/1.1  | Request Line  |
+| 404 215  | Status Code  |
+| ![image](https://user-images.githubusercontent.com/71150667/139294365-9fea83c2-2632-4c2a-b170-8fcb9b78e367.png)  | User Agent  |
 
 
+**Successful site log example**
 
+| Field Value  | Field Name |
+| ------------- | ------------- |
+| 10.0.5.4  | Client IP |
+| ![image](https://user-images.githubusercontent.com/71150667/139294654-a7baae98-b54b-42da-b47c-8403ae99159d.png) | Timestamp  |
+| ![image](https://user-images.githubusercontent.com/71150667/139294780-77b9332c-df74-45dc-851f-c231b499a47f.png) | Request Line  |
+| ![image](https://user-images.githubusercontent.com/71150667/139294835-049381df-1b0f-4d91-a9d1-1505f20ef720.png) | Status Code  |
+| ![image](https://user-images.githubusercontent.com/71150667/139294897-b884e984-50f4-4359-be08-786cfb206ebc.png)  | User Agent  |
 
 
 
