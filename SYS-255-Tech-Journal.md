@@ -358,7 +358,57 @@ HELPFUL SITE: https://www.thegeekdiary.com/how-to-connect-to-an-active-directory
 | ![image](https://user-images.githubusercontent.com/71150667/139294835-049381df-1b0f-4d91-a9d1-1505f20ef720.png) | Status Code  |
 | ![image](https://user-images.githubusercontent.com/71150667/139294897-b884e984-50f4-4359-be08-786cfb206ebc.png)  | User Agent  |
 
+# Creating a file server (Windows Server) 
 
+
+**Joining fileserver to domain:**
+sconfig, join domain 
+
+or in powershell: Add-Computer -DomainName "ad.activedirectorypro.com" -OUPath "OU=Sales,OU=ADPRO Computers,DC=ad,DC=activedirectorypro,DC=com"
+
+**Once server is joined to domain and the server is working in DNS**
+- Get to server manager and add the file server
+![image](https://user-images.githubusercontent.com/71150667/139742358-aa77d0df-5dae-4bae-be5c-fdbbbab1cb58.png)
+- Add roles and features to the server
+![image](https://user-images.githubusercontent.com/71150667/139742424-a75bed34-9224-4898-9f04-3c614c745713.png)
+- Make sure to add the following roles
+![image](https://user-images.githubusercontent.com/71150667/139742499-c1a0f81b-56f0-471c-8c2d-e9dd00ba1c31.png)
+
+**File Server Officially created and on the domain, now we just have to add network drives for the file server**
+
+- The first step is to create a share for the server, once we have the share we can add network drives that point to the share
+
+1. Go to Server Manager > File and storage Services > Shares
+
+2. Add a new share for the file server
+![image](https://user-images.githubusercontent.com/71150667/139742932-08edf4e8-4db9-4ef6-beff-b64f8b764d01.png)
+
+3. Do Default settings, make sure to choose file server as location
+
+4. You should see a share for your file server, you can get the location by right clicking the share and clicking in the tab of the file location
+![image](https://user-images.githubusercontent.com/71150667/139743421-75855370-5dab-42ab-99bb-b72c6c5b7623.png)
+
+If you arnt able to create a share then ensure the File Server role is installed on the correct server
+
+5. Once you've successfully created a network share -  In the Group Policy Management Console, Right Click and Select “Create a GPO in this domain, and Link it here”
+
+Be sure to create it in an OU that will cover over the properly needed users that should be able to access the file servers drives, For exmple in the below SC I added the policies to the SYS255 OU which included the Accounts OU in it which contains all the users if I opened Active Directory users and groups. 
+![image](https://user-images.githubusercontent.com/71150667/139743901-25634cac-4ec9-4c2e-83c6-5ffff5b7e947.png)
+
+6. Name the new GPO
+
+7. Edit the newly created GPOS, go to: user configuration, preferences, Drive maps
+
+8. Right Click Drive Mappings, Select New – > Mapped Drive
+
+9. Configure Drive Mapping Properties
+
+_General Tab Settings_
+
+In location put the path to the share/folder you want to map a drive to. (![image](https://user-images.githubusercontent.com/71150667/139743421-75855370-5dab-42ab-99bb-b72c6c5b7623.png))
+Select a drive letter
+Choose Update for action
+Label as: This is optional but may be beneficial for users. (basically what name pops up for users seeing network drive)
 
 
 
