@@ -414,10 +414,34 @@ Be sure to create it in an OU that will cover over the properly needed users tha
 _General Tab Settings_
 
 In location put the path to the share/folder you want to map a drive to.
+
  (![image](https://user-images.githubusercontent.com/71150667/139743421-75855370-5dab-42ab-99bb-b72c6c5b7623.png))
+
 Select a drive letter
 Choose Update for action
 Label as: This is optional but may be beneficial for users. (basically what name pops up for users seeing network drive)
+
+_Common Tab Settings_
+![image](https://user-images.githubusercontent.com/71150667/139744740-ed4f279f-137f-4d41-8ed7-60e7e8c168da.png)
+
+In targeting window: Target the OU that contains users, so for me I had to target accounts 
+
+You can change who has access to what within the drive such as setting to read only for non admin users in the delegation tab
+![image](https://user-images.githubusercontent.com/71150667/139745289-2cbda9e8-e5cf-456b-9de8-4f54ef5b72d8.png)
+
+Creating a mapped drive for individual users 
+
+Essentially you just have to make a new policy with a different map letter, and for the location put
+![image](https://user-images.githubusercontent.com/71150667/139745526-8d453276-6f0c-456f-aeb7-738ace56e17f.png)
+
+You also want to make sure inside the fileserver you have a users folder created with folders for the users that are gonna have seperate home drives
+![image](https://user-images.githubusercontent.com/71150667/139745930-8945403c-2552-4a63-8b76-3e3c88e092e9.png)
+
+Inside of each of those folders are basically the separate home drives that Alice and Bob sees 
+
+
+
+
 
 
 
