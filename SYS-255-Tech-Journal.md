@@ -1,3 +1,20 @@
+**Linux notes**
+
+ "top" command
+-Interactive and live view of your system
+-Basic task manager for Linux 
+
+"ctrl+c" = terminate running process
+"ctrl z" = stop running process (just pauses it)
+"jobs" = view paused processes
+%1 = brings first paused process out
+%2 =brings second paused process out
+fg = brings jobs back to foreground if you ctrl z
+
+cd / = root of file system (like c drive on windows system
+ls -lrt = list files and directories in reverse order by timestamp (most recent shows at bottom of screen)
+boot = directory where kernel boots from
+
 # Lab 1
 This lab was a introduction into building our own small network, we setup the environments for both a firewall and a workstation. We created both a WAN and LAN configuration on the firewall so that they could communicate with one another in our lab environment.
 
