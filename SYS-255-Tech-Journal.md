@@ -15,6 +15,13 @@ cd / = root of file system (like c drive on windows system
 ls -lrt = list files and directories in reverse order by timestamp (most recent shows at bottom of screen)
 boot = directory where kernel boots from
 
+
+SOA - start of authority, tells name server where the zone starts for DNS : DNS CONFIG ON LINUX: ![image](https://user-images.githubusercontent.com/71150667/141327597-14993ba2-faac-47ef-980b-f01a2889fbce.png)
+
+
+sudo apt update - downloading metadeta from any configured source on your system, it updates your packages
+sudo apt upgrade - applies any new software that needs to install
+
 # Lab 1
 This lab was a introduction into building our own small network, we setup the environments for both a firewall and a workstation. We created both a WAN and LAN configuration on the firewall so that they could communicate with one another in our lab environment.
 
