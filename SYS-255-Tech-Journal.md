@@ -466,6 +466,20 @@ Inside of each of those folders are basically the separate home drives that Alic
 
 
 
+# Ansible lab
+This lab was about setting up the automation tool ansible on our ubuntu and centos workstations. 
+
+Youll have to install it through
+
+The first step of this lab is setting up accessibility between the original ansible management host and the other systems youll be adding this is done by generating a rsa key and copying the id to a user on the system you wanna add the key to 
+
+-ssh-keygen -t rsa -b 4096
+-ssh-copy-id ryan@mail
+
+In the links below theres tutorials for installing and setting up the host file 
+
+https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-ansible-on-centos-7
+https://phoenixnap.com/kb/install-ansible-ubuntu-20-04
 
 
 
