@@ -12,5 +12,8 @@ you can also add records using add-DnsServerResourceRecord
 
 display user : https://docs.microsoft.com/en-us/powershell/module/activedirectory/get-aduser?view=windowsserver2022-ps
 
+How to find all zones, and find ptr records in powershell
+![image](https://user-images.githubusercontent.com/71150667/150810557-8c1cb451-9966-400c-b70f-6ceb9b7d78c0.png)
+
  
 
