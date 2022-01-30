@@ -30,7 +30,10 @@ How to find all zones, and find ptr records in powershell
 
 ![image](https://user-images.githubusercontent.com/71150667/151713619-d819f2b2-6019-4e57-bfa8-4c96dd959a8c.png)
 
--Install snmp on windows device (specifically in this case a server core active directory) through the server manager , make sure to allow remote event log management or you wont be able to look at services on a remote devices
+-Install snmp on windows device (specifically in this case a server core active directory) through the server manager , make sure to allow remote event log management or you wont be able to look at services on a remote devices:
+![image](https://user-images.githubusercontent.com/71150667/151713728-c7943154-76b5-4bbd-aaa0-90e8a731b269.png)
+
+- Configure SNMP security tab and simply add the community tag and allow packets from your SNMP server
 
 
  
