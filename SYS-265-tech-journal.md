@@ -15,5 +15,15 @@ display user : https://docs.microsoft.com/en-us/powershell/module/activedirector
 How to find all zones, and find ptr records in powershell
 ![image](https://user-images.githubusercontent.com/71150667/150810557-8c1cb451-9966-400c-b70f-6ceb9b7d78c0.png)
 
+
+# Lab - Network Management
+
+- Lab was all about configuring snmp, we configured snmp on the firewall through pfsense with the snmp daemon, then also installed it both on the nmon and web centos servers. 
+
+- There was a lot of refreshers with setting up and configuring the centos devices, one thing is to rememeber is you join domains on linux devices through realMD, which I have the tutorial for in my SYS255 tech journal
+
+- Install snmp on Centos 7:  **sudo yum install net-snmp-utils** (thats for clients only) add "net-snmp" when installing snmp **server**
+
+- How to use snmp (Centos commands): snmpwalk -Os -c "community tag"  -v2c "hostname of what device your trying to snmp query" 
  
 
