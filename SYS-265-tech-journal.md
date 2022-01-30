@@ -24,6 +24,14 @@ How to find all zones, and find ptr records in powershell
 
 - Install snmp on Centos 7:  **sudo yum install net-snmp-utils** (thats for clients only) add "net-snmp" when installing snmp **server**
 
-- How to use snmp (Centos commands): snmpwalk -Os -c "community tag"  -v2c "hostname of what device your trying to snmp query" 
+- How to use snmp (Centos commands): test **nslookup** then **snmpwalk -Os -c "community tag"  -v2c "hostname of what device your trying to snmp query" **
+
+-Config file and setting up SNMP server:
+
+![image](https://user-images.githubusercontent.com/71150667/151713619-d819f2b2-6019-4e57-bfa8-4c96dd959a8c.png)
+
+-Install snmp on windows device (specifically in this case a server core active directory) through the server manager , make sure to allow remote event log management or you wont be able to look at services on a remote devices
+
+
  
 
