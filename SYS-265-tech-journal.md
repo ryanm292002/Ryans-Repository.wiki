@@ -36,5 +36,39 @@ How to find all zones, and find ptr records in powershell
 - Configure SNMP security tab and simply add the community tag and allow packets from your SNMP server
 
 # Docker lab
+
+Create new sudo user ubuntu:
+![image](https://user-images.githubusercontent.com/71150667/153901760-a479831b-43fe-4acf-bd25-a15be132cefa.png)
+
+Adjust network on ubuntu server:
+![image](https://user-images.githubusercontent.com/71150667/153902056-ed3b0c99-7a9b-46b0-b1f7-8778b2cf1d2e.png)
+
+upgrade/update packages:
+![image](https://user-images.githubusercontent.com/71150667/153902495-5302f10c-2e86-4d85-aa45-aedc57805682.png)
+
+Install Docker
+![image](https://user-images.githubusercontent.com/71150667/153902720-5fd061d0-4382-4370-80e8-6a875039af50.png)
+
+Putting user in sudo Docker group
+![image](https://user-images.githubusercontent.com/71150667/153902911-94fdc769-d32b-474b-a464-18b10d579ae1.png)
+
+Docker Documentation/tutorial: 
+https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+
+Install Docker Compose: 
+![image](https://user-images.githubusercontent.com/71150667/153903134-037b3f6e-3e3c-4f6c-b862-be13d7745260.png)
+
+Example of Docker Run command:
+![image](https://user-images.githubusercontent.com/71150667/153903362-5291c467-2754-48f3-970e-941962008ad9.png)
+
+Configuring WordPress on ubuntu with docker:
+1.
+![image](https://user-images.githubusercontent.com/71150667/153903553-4d8a687b-47cc-4174-8c64-28ffee5312b0.png)
+2.
+![image](https://user-images.githubusercontent.com/71150667/153903727-6d4a3939-de0d-4eb2-bd91-e0068cb45fe5.png)
+
+
+
+
  
 
