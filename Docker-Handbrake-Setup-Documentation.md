@@ -33,11 +33,15 @@ https://github.com/ryanm292002/Ryans-Repository/commit/5c271a4216d963f30669e9d41
 
 The /storage is important, this is the directory of which Handbrake can see your files, as its set in the default setup, $HOME allows for all the files in the home directory to be in the scope of handbrakes file selection
 
+/watch directory created is like the input directory, any video put into there will automatically be detected by handbrake and encoded for use 
+
+/output - videos after they've been encoded and the video that's actively being changed when you make changes to it in handbrake
+
 Make sure to name the file docker-compose.yml in the handbrake folder 
 
-5. Run command:
+5. From directory with .yml Run command:
 
-docker run handbrake
+dockercompose up -d, this will make handbrake run in the background
 
 6. You can check whether or not the handbrake container is running with:
 docker container ls
@@ -47,3 +51,18 @@ this shows info such as the container name and what port it is running on
 
 You can access the GUI by going to a browser
 (I used chrome which seemed to work wonders)
+search up:
+http://<HOST IP ADDR>:5800
+
+This is what the GUI looks like from a chrome tab
+
+8. From there you should be all set and be able to transcode and edit media files, any videos you have in the /watch folder created in the docker-compose.yml file will be automatically loaded into handbrake and encoded automatically to prepare it for whatever your needs are
+
+9. installing the handbrake cli interface is quite simple, helpful start guides on how to use the cli can be found in the handbrake.fr link found at the top of this documentation. 
+
+run:
+sudo apt-get install -y handbrake-cli
+
+
+
+
