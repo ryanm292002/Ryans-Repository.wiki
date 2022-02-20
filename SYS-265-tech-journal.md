@@ -67,6 +67,10 @@ Configuring WordPress on ubuntu with docker:
 2.
 ![image](https://user-images.githubusercontent.com/71150667/153903727-6d4a3939-de0d-4eb2-bd91-e0068cb45fe5.png)
 
+# Git and linux script lab\
+
+aa
+
 
 
 
