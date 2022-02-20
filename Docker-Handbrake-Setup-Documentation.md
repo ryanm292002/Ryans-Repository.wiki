@@ -15,9 +15,15 @@ Sources of what I used to install handbrake:
 -https://github.com/jlesage/docker-handbrake
 -https://handbrake.fr/docs/en/latest/cli/command-line-reference.html
 
-# Steps I took to successfully install and use handbrake on a Ubuntu device 
+# Steps to successfully install and use handbrake on a Ubuntu device 
 (starting with GUI first then at the end will be the steps to install the Handbrake CLI interface)
 
-1. Make sure everything is working fine, connections and whatnot 
+1. Make sure everything on the docker device is working fine, connections, docker is installed and working how it's supposed to
 
-2. 
+(run this command, which will gather the handbrake data needed to start)
+2. docker pull jlesage/handbrake
+
+3. From your home directory you change directories (cd) into /docker/appdata/handbrake
+this is where you make the docker-compose.yml file 
+
+4. The docker compose file can be found here (cp 
