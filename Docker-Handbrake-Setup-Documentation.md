@@ -52,7 +52,7 @@ this shows info such as the container name and what port it is running on
 You can access the GUI by going to a browser
 (I used chrome which seemed to work wonders)
 search up:
-http://<HOST IP ADDR>:5800
+http://hostip:5800
 
 This is what the GUI looks like from a chrome tab
 
