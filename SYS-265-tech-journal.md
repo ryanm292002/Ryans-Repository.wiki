@@ -101,7 +101,7 @@ Install Ansible:
 sudo apt install ansible sshpass python3-paramiko
 
 Ansible ping ad hoc: 
-![image](https://user-images.githubusercontent.com/71150667/156274176-788a5e06-37f8-4e61-a414-e2d28ab0ca8c.png)
+![image](https://user-images.githubusercontent.com/71150667/156274458-08eaf814-f670-4a28-9661-b40cc54349d4.png)
 
 Ansible id ad hoc: 
 ![image](https://user-images.githubusercontent.com/71150667/156274403-0f94c420-766a-408f-8817-fc7bdd595a34.png)
