@@ -106,7 +106,26 @@ Ansible ping ad hoc:
 Ansible id ad hoc: 
 ![image](https://user-images.githubusercontent.com/71150667/156274403-0f94c420-766a-408f-8817-fc7bdd595a34.png)
 
+Ansible-galaxy download (webmin used as example):
+![image](https://user-images.githubusercontent.com/71150667/156274555-b60cc66a-dcf4-4461-8efa-6bbf8dd04090.png)
 
+Ansible playbook example (webmin used):
+![image](https://user-images.githubusercontent.com/71150667/156274629-848d2857-f0df-4f85-8679-aad07ef4004a.png)
+
+run playbook:
+![image](https://user-images.githubusercontent.com/71150667/156274662-6505fea9-d733-49c2-9e93-1a84bf0aaf21.png)
+
+Install SSH from powershell:
+1. Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+2. Start-Service sshd
+3. Set-Service -Name sshd -StartupType 'Automatic'
+
+Set powershell as default shell when ssh into device:
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+
+Deploy software on windows devices with win chocolatey (playbook example):
+![image](https://user-images.githubusercontent.com/71150667/156274926-51b31145-c8f4-4923-9a82-716cccb855b6.png)
 
 
 
