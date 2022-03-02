@@ -88,7 +88,25 @@ https://github.com/ryanm292002/Ryans-Repository/blob/master/SYS265/linux/centos7
 
 # Ansible lab
 
-aa
+For networking, use nmtui on linux devices or run:
+"sudo ip addr add 10.102.66.200/24 dev enp0s25"
+
+sudo user on ubuntu:
+![image](https://user-images.githubusercontent.com/71150667/156274176-788a5e06-37f8-4e61-a414-e2d28ab0ca8c.png)
+
+sudo su - 'name of user'
+^allows you to switch to specified user
+
+Install Ansible:
+sudo apt install ansible sshpass python3-paramiko
+
+Ansible ping ad hoc: 
+![image](https://user-images.githubusercontent.com/71150667/156274176-788a5e06-37f8-4e61-a414-e2d28ab0ca8c.png)
+
+Ansible id ad hoc: 
+![image](https://user-images.githubusercontent.com/71150667/156274403-0f94c420-766a-408f-8817-fc7bdd595a34.png)
+
+
 
 
 
