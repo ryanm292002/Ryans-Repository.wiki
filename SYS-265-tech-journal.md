@@ -69,7 +69,22 @@ Configuring WordPress on ubuntu with docker:
 
 # Git and linux script lab\
 
-aa
+When doing git clone you just wanna do the link of your repository, the URL in the browser search tab
+
+0. git pull
+1. git add
+2. git commit -m 'message'
+3. git push
+git status is also helpful if you're lost
+
+-create subdirectories into new directory:
+![image](https://user-images.githubusercontent.com/71150667/156273201-bf2df7c1-9764-42f3-9b93-24ca675a2aa7.png)
+
+rsa keypair:
+![image](https://user-images.githubusercontent.com/71150667/156273348-37d5d2cb-442e-4de6-bf44-1d934d0f2931.png)
+
+new  ssh user script (run script with name of user you want to create):
+https://github.com/ryanm292002/Ryans-Repository/blob/master/SYS265/linux/centos7/secure-ssh.sh
 
 # Ansible lab
 
