@@ -128,6 +128,8 @@ Deploy software on windows devices with win chocolatey (playbook example):
 ![image](https://user-images.githubusercontent.com/71150667/156274926-51b31145-c8f4-4923-9a82-716cccb855b6.png)
 
 
+# AD GPO + SW LAB 
+
 
  
 
