@@ -98,7 +98,7 @@ This lab was about setting up a DNS within our virtual lab environment and addin
 -Active Directory vs Domain Controller- Active Directory is where you find the configuration of all the users and groups within your network, the domain controller is basically the server that runs the active directory
 
 
-# Lab 3
+# Lab 3 setting up linux 
 This lab was mostly about working in a Linux (censeos) command line environment and setting up the Linux environment to setup the DHCP server for the LAN  were currently setting up
 
 useradd -mk /etc/skel -s /bin/bash -d /home/username username
@@ -131,7 +131,7 @@ Just practice linux, go through and learn commands and all the options for the c
 site for commands: https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners
 
 
-# Lab 4
+# Lab 4 DHCP
 This lab was actually configuring our new Linux censos VM to be the DHCP server, also configuring the workstation to automatically be configured on the network by the new DHCP setup.
 
 Download putty or use ssh through powershell to access dhcp server through workstation, makes it less complicated. 
